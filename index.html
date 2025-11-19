@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aena | Portofolio Akuntansi - Coquette Chic</title>
+    <!-- Memuat Tailwind CSS untuk styling responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Tailwind untuk tema Coquette -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Background Pink Pastel Lembut
+                        'coquette-bg': '#fcf0f2', 
+                        // Mawar Tua untuk teks utama dan aksen
+                        'coquette-primary': '#a16e83', 
+                        // Pink Muda untuk highlight
+                        'coquette-secondary': '#f3d9dd', 
+                        // Teks yang lebih gelap
+                        'coquette-text': '#5a5560', 
+                    },
+                    fontFamily: {
+                        // Font Serif yang elegan untuk judul
+                        serif: ['Cormorant Garamond', 'serif'], 
+                        // Font Sans-serif untuk body text
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Memuat Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Gaya kustom untuk efek lembut dan detail coquette */
+        body {
+            /* Pastikan background sesuai permintaan pink pastel */
+            background-color: var(--tw-colors-coquette-bg);
+        }
+        
+        /* Dekorasi pita kecil (Inline SVG sebagai pseudo-element) */
+        .ribbon-detail {
+            position: relative;
+        }
+        .ribbon-detail::before {
+            content: '';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 30px;
+            height: 30px;
+            /* Inline SVG untuk bentuk pita sederhana */
+            mask-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2A4 4 0 0 0 8 6C8 7.39 8.78 8.63 10 9.27V12H8v2h4v8h2v-8h4v-2h-2V9.27C15.22 8.63 16 7.39 16 6A4 4 0 0 0 12 2z"/></svg>');
+            mask-size: cover;
+            background-color: #a16e83; /* Warna coquette-primary */
+            opacity: 0.7;
+        }
+
+        /* Styling untuk card/kotak informasi dengan shadow lembut */
+        .info-card {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 10px 15px rgba(243, 217, 221, 0.5); 
+        }
+        
+        /* Hover effect untuk tombol kontak */
+        .contact-button {
+            transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+        }
+        .contact-button:hover {
+            transform: translateY(-2px);
+            background-color: #5a5560; /* Berubah ke warna teks gelap saat di-hover */
+            box-shadow: 0 6px 10px rgba(161, 110, 131, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-coquette-bg text-coquette-text font-sans antialiased min-h-screen pb-12">
+
+    <!-- Kontainer Utama: Dibatasi lebarnya untuk minimalisme dan responsif -->
+    <div class="max-w-3xl mx-auto p-6 md:p-10">
+
+        <!-- Header: Judul & Status -->
+        <header class="text-center mb-16 pt-8">
+            <!-- Dekorasi pita/busur kecil di atas nama -->
+            <div class="ribbon-detail mx-auto mb-6"></div> 
+            
+            <h1 class="text-6xl font-serif font-extrabold italic text-coquette-primary tracking-wider mb-1">
+                Aena
+            </h1>
+            <p class="text-lg font-sans font-light tracking-wide text-coquette-text">
+                Pelajar Akuntansi | Coquette Chic Portfolio
+            </p>
+            <hr class="w-24 mx-auto my-5 border border-coquette-secondary/80">
+        </header>
+
+        <!-- Bagian Tentang Saya (About Me) -->
+        <section id="tentang" class="mb-12 bg-white p-8 rounded-2xl info-card border border-coquette-secondary/50">
+            <h2 class="text-3xl font-serif font-bold mb-4 text-coquette-primary">
+                Sekilas
+            </h2>
+            <p class="text-base leading-relaxed font-sans text-gray-700">
+                Halo! Saya aena, seorang pelajar dari SMK Dewi Sartika yang sedang mengejar ketelitian dan keindahan dalam dunia Akuntansi.
+                Saya percaya pada keanggunan detail dan dedikasi pada ketelitian, yang tercermin dalam estetika coquette yang saya pilih.
+                Portofolio ini akan menjadi catatan perjalanan saya dalam menguasai pembukuan, analisis, dan penyusunan laporan keuangan yang sempurna.
+            </p>
+        </section>
+
+        <!-- Bagian Riwayat Pendidikan -->
+        <section id="pendidikan" class="mb-12">
+            <h2 class="text-3xl font-serif font-bold mb-6 text-coquette-primary">
+                Riwayat Pendidikan
+            </h2>
+            <div class="space-y-6">
+                <!-- Item Pendidikan: SMK Dewi Sartika -->
+                <div class="bg-coquette-secondary/40 p-6 rounded-xl info-card border border-coquette-secondary transition duration-300 hover:shadow-xl">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center">
+                        <h3 class="text-xl font-serif font-semibold text-coquette-text">SMK Dewi Sartika</h3>
+                        <span class="text-sm font-sans font-light text-gray-600 mt-1 sm:mt-0 bg-coquette-secondary px-3 py-1 rounded-full">2021 - Sekarang</span>
+                    </div>
+                    <p class="text-lg font-sans font-medium text-coquette-primary mt-2 italic">Jurusan Akuntansi</p>
+                    <ul class="list-disc list-inside text-sm mt-3 ml-4 space-y-1 text-gray-600">
+                        <li>Fokus utama pada siklus akuntansi penuh (Jurnal hingga Laporan Keuangan).</li>
+                        <li>Penguasaan dasar-dasar perpajakan dan audit sederhana.</li>
+                        <li>Keterampilan aplikasi MS Excel untuk pemodelan data keuangan.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian Keterampilan (Skills) -->
+        <section id="keahlian" class="mb-12 bg-white p-8 rounded-2xl info-card border border-coquette-secondary/50">
+            <h2 class="text-3xl font-serif font-bold mb-4 text-coquette-primary">
+                Keterampilan
+            </h2>
+            <div class="flex flex-wrap gap-3">
+                <!-- Chip Keterampilan -->
+                <span class="px-4 py-2 bg-coquette-secondary/70 text-coquette-primary font-sans font-medium rounded-full shadow-sm text-sm">Pembukuan Jurnal</span>
+                <span class="px-4 py-2 bg-coquette-secondary/70 text-coquette-primary font-sans font-medium rounded-full shadow-sm text-sm">MS Excel</span>
+                <span class="px-4 py-2 bg-coquette-secondary/70 text-coquette-primary font-sans font-medium rounded-full shadow-sm text-sm">Laporan Keuangan</span>
+                <span class="px-4 py-2 bg-coquette-secondary/70 text-coquette-primary font-sans font-medium rounded-full shadow-sm text-sm">Analisis Dasar</span>
+            </div>
+        </section>
+
+
+        <!-- Bagian Kontak -->
+        <section id="kontak" class="text-center p-8 bg-coquette-secondary/30 rounded-2xl shadow-inner">
+            <h2 class="text-2xl font-serif font-bold mb-4 text-coquette-primary">
+                Mari Terhubung
+            </h2>
+            <p class="text-base mb-6 text-gray-700 font-sans">
+                Kirimkan email untuk peluang kolaborasi, magang, atau sekadar berbagi pandangan.
+            </p>
+            <a href="mailto:aena.pelajar@email.com" 
+               class="contact-button bg-coquette-primary text-white font-sans font-semibold py-3 px-8 rounded-full inline-block text-lg shadow-lg">
+                Kirim Email Manis
+            </a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center mt-12 text-sm text-gray-500 font-sans">
+            <p>&copy; 2024 aena. Dirancang dengan keanggunan *Coquette*.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
